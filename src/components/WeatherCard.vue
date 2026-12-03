@@ -147,22 +147,22 @@ const removePlace = (placeName) => {
   opacity: 0;
 }
 .bg-sunny {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url('./weather-sunny.png');
+  background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url('/skypulse/weather-sunny.png');
   background-size: cover;
   background-position: center;
 }
 .bg-cloudy {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url('./weather-cloudy.png');
+  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url('/skypulse/weather-cloudy.png');
   background-size: cover;
   background-position: center;
 }
 .bg-rainy {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('./weather-rainy.png');
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('/skypulse/weather-rainy.png');
   background-size: cover;
   background-position: center;
 }
 .bg-snowy {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url('./weather-snowy.png');
+  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url('/skypulse/weather-snowy.png');
   background-size: cover;
   background-position: center;
 }
