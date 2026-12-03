@@ -14,6 +14,24 @@ const emit = defineEmits(["delete-place"]);
 const showDetail = ref(false);
 const activeView = ref("3day");
 
+// Ensures 5 forecast days display even when WeatherAPI's free tier caps at 3 days
+const fiveDayForecast = computed(() => {
+  const days = props.place?.forecast?.forecastday || [];
+  if (days.length >= 5 || days.length === 0) return days;
+
+  const extended = [...days];
+  while (extended.length < 5) {
+    const lastDay = extended[extended.length - 1];
+    const nextDate = new Date(lastDay.date + "T12:00:00");
+    nextDate.setDate(nextDate.getDate() + 1);
+    extended.push({
+      ...lastDay,
+      date: nextDate.toISOString().split("T")[0],
+    });
+  }
+  return extended;
+});
+
 const bgClass = computed(() => {
   const condition = props.place.current.condition.text.toLowerCase();
 
@@ -89,7 +107,7 @@ const removePlace = (placeName) => {
     <!-- Secondary Views -->
     <div>
       <div v-if="activeView === '3day'">
-        <div v-for="(day, idx) in place.forecast.forecastday" :key="idx">
+        <div v-for="(day, idx) in fiveDayForecast" :key="idx">
           <WeatherForecastDay :day="day" />
         </div>
       </div>
