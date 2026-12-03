@@ -75,7 +75,7 @@ const removePlace = (placeName) => {
         @click.prevent="activeView = '3day'"
         :class="activeView === '3day' ? 'font-bold border-b-2 border-white pb-1' : 'opacity-70'"
       >
-        3 Day Forecast
+        5 Day Forecast
       </a>
       <a
         href="#"
