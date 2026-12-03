@@ -27,7 +27,7 @@
   
   const getWeather = async (id) => {
     const res = await fetch(
-      `https://api.weatherapi.com/v1/forecast.json?key=90bba4ffa2e3480a90110154260312&q=id:${id}&days=3&aqi=no&alerts=no`
+      `https://api.weatherapi.com/v1/forecast.json?key=90bba4ffa2e3480a90110154260312&q=id:${id}&days=5&aqi=no&alerts=no`
       )
     
     const data = await res.json()
